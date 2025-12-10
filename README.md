@@ -7,7 +7,7 @@ L'applicazione deve consentire l'analisi di foto di movimenti di riatletizzazion
 
 In particolare l'applicazione dovrà permettere di caricare foto con dei marker di riferimento posti sul paziente in modo da calcolare gli angoli di movimento. L'applicazione dovrà essere in grado di disegnare dei vettori tra i marker per calcolare gli angoli di movimento e fornire un feedback visivo all'utente. Inoltre, l'applicazione dovrà consentire di memorizzare i dati relativi ai pazienti, agli esercizi eseguiti e ai risultati ottenuti, in modo da poter tenere traccia del progresso del paziente nel tempo.
 
-## Scenario di utilizzo
+## Scenario di utilizzo
 
 - L'utente accede all'applicazione web tramite un browser ed esegue l'accesso con login/password.
 - L'utente carica le foto delle fasi di movimento del paziente che esegue un esercizio fisico, con i marker di riferimento visibili.
