@@ -1,0 +1,160 @@
+.rom-analyzer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.rom-analyzer h1 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.control-group label {
+  font-weight: 600;
+  color: #555;
+  font-size: 14px;
+}
+
+.control-group input[type='file'] {
+  padding: 8px;
+  border: 2px dashed #ccc;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
+
+.control-group input[type='file']:hover {
+  border-color: #007bff;
+}
+
+.control-group select {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
+
+.detect-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.detect-button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.detect-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.error {
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #fee;
+  border: 1px solid #fcc;
+  border-radius: 4px;
+  color: #c00;
+}
+
+.results {
+  margin-bottom: 20px;
+}
+
+.stats {
+  padding: 15px;
+  background: #e8f5e9;
+  border-radius: 4px;
+}
+
+.stats p {
+  margin: 5px 0;
+}
+
+.angle-result {
+  font-size: 24px;
+  color: #2e7d32;
+}
+
+.warning {
+  color: #f57c00;
+  font-style: italic;
+}
+
+.canvas-container {
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fafafa;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.canvas-container canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.placeholder {
+  color: #999;
+  font-size: 18px;
+  text-align: center;
+  padding: 40px;
+}
+
+.instructions {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 8px;
+}
+
+.instructions h3 {
+  margin-top: 0;
+  color: #e65100;
+}
+
+.instructions ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.instructions li {
+  margin-bottom: 8px;
+  color: #555;
+}
